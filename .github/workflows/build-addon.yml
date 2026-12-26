@@ -1,0 +1,21 @@
+name: Build PortalLab Technology Expansion
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON
+        run: find behavior_pack resource_pack -name '*.json' -print0 | xargs -0 -n1 jq empty
+      - name: Package mcaddon
+        run: mkdir -p dist && zip -qr dist/PortalLab_Technology_Expansion.mcaddon behavior_pack resource_pack
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PortalLab_Technology_Expansion
+          path: dist/PortalLab_Technology_Expansion.mcaddon
+          if-no-files-found: error
