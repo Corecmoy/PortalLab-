@@ -1,0 +1,46 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "PortalLab Technology Expansion BP",
+    "description": "Original Portal-inspired technology systems",
+    "uuid": "d2e6d5f1-5d1b-4e31-9c2a-0f5a1a1b1001",
+    "version": [
+      1,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      62
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "d2e6d5f1-5d1b-4e31-9c2a-0f5a1a1b1004",
+      "version": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "d2e6d5f1-5d1b-4e31-9c2a-0f5a1a1b1003",
+      "version": [
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.7.0"
+    }
+  ]
+}

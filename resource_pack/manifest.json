@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "PortalLab Technology Expansion RP",
+    "description": "Visual resources for PortalLab Technology Expansion",
+    "uuid": "d2e6d5f1-5d1b-4e31-9c2a-0f5a1a1b1002",
+    "version": [
+      1,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      62
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "d2e6d5f1-5d1b-4e31-9c2a-0f5a1a1b1005",
+      "version": [
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "d2e6d5f1-5d1b-4e31-9c2a-0f5a1a1b1001",
+      "version": [
+        1,
+        0,
+        1
+      ]
+    }
+  ]
+}

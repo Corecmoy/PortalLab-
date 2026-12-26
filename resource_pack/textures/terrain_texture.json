@@ -1,0 +1,50 @@
+{
+  "resource_pack_name": "portal_lab_technology_expansion",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "portaltech_laser": {
+      "textures": "textures/blocks/sea_lantern"
+    },
+    "portaltech_receiver": {
+      "textures": "textures/blocks/target_side"
+    },
+    "portaltech_mirror": {
+      "textures": "textures/blocks/iron_block"
+    },
+    "portaltech_generator": {
+      "textures": "textures/blocks/furnace_front_on"
+    },
+    "portaltech_capacitor": {
+      "textures": "textures/blocks/redstone_block"
+    },
+    "portaltech_cable": {
+      "textures": "textures/blocks/iron_block"
+    },
+    "portaltech_logic": {
+      "textures": "textures/blocks/observer_front"
+    },
+    "portaltech_funnel": {
+      "textures": "textures/blocks/beacon"
+    },
+    "portaltech_faithplate": {
+      "textures": "textures/blocks/iron_trapdoor"
+    },
+    "portaltech_gel_blue": {
+      "textures": "textures/blocks/slime"
+    },
+    "portaltech_gel_orange": {
+      "textures": "textures/blocks/honey"
+    },
+    "portaltech_tube": {
+      "textures": "textures/blocks/glass"
+    },
+    "portaltech_barrier": {
+      "textures": "textures/blocks/barrier"
+    },
+    "portaltech_terminal": {
+      "textures": "textures/blocks/diamond_block"
+    }
+  }
+}
